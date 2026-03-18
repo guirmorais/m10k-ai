@@ -1,0 +1,17 @@
+{
+  "name": "Mentoria M10k — Instagram AI",
+  "short_name": "M10k AI",
+  "description": "Gerador de roteiros para Instagram com Inteligência Artificial",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050a14",
+  "theme_color": "#050a14",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%234a9eff'/><text x='96' y='130' font-size='100' text-anchor='middle' fill='white'>✦</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
